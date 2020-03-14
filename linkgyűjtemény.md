@@ -1,0 +1,4 @@
+
+[Online oktatás szerkeszthető táblázat](https://docs.google.com/spreadsheets/d/18isUq_TSEw-7qZu-RHhFv_uOLmPG6UJ14fvzFB2_w28/edit?fbclid=IwAR2EMFs8nKld5t8BvVqzJU9s72_OdfV57jCV9TqMBvrxwxUeVQexCux-4SI#gid=0)
+
+[Ingyenessé tett onnline oktatási megoldások](https://docs.google.com/spreadsheets/d/1NUKLZN7hGSu1Hzm70kfzBKs-lsSELaEMggS60Bi2O2I/htmlview?usp=embed_facebook&fbclid=IwAR0Tm6ZRUvkgo7i7oR6Ffu32x513v5gqB4XvSPXbDcMvx6yD2cYGXakQ7nw&sle=true&pru=AAABcPpeDaw*ol-VpNBsBtWfYQpyaQnayQ)
