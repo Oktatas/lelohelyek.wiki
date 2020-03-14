@@ -6,3 +6,5 @@
 [Mozaik kiadó ingyenessé tett kiadványai](https://www.mozaweb.hu/course.php?cmd=book_list_inner&spec=subjects&fbclid=IwAR2omaMMZv4f6yLsDdBOhE5MIaZqpIL7HAMhrYX8cjnFGs8g8UYtfUo0XCE) ([FB](https://www.facebook.com/groups/496041051271792/permalink/496887331187164/))
 
 [Rajz és vizuális kultúra](https://quizlet.com/borka_moravcsik/folders/rajz-es-vizualis-kultura/sets?fbclid=IwAR17QPnLzNgnjDFN5cM6N93v5JnjKr_63bvTBBAdQMUBbFVrVRUQo7m7uHU) ([FB](https://www.facebook.com/groups/496041051271792/permalink/496881734521057/))
+
+[Online feladatok](https://iwitness.usc.edu/sfi/Activity/?fbclid=IwAR2N7_5sa-SxkpqEjYIZABBBXCltiUqayU1389vSqVWoWiZ453HLwmV8_uY) ([FB](https://www.facebook.com/groups/496041051271792/permalink/496824357860128/))
